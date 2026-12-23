@@ -5,7 +5,7 @@ import { registerProjectTools } from "./tools/project-tools.js";
 import { registerAreaTools } from "./tools/area-tools.js";
 import { registerViewTools } from "./tools/view-tools.js";
 
-export async function startMcpServer() {
+export function createMcpServer(): McpServer {
   const server = new McpServer({
     name: "tada",
     version: "0.1.0",
@@ -15,7 +15,11 @@ export async function startMcpServer() {
   registerProjectTools(server);
   registerAreaTools(server);
   registerViewTools(server);
+  return server;
+}
 
+export async function startMcpServer() {
+  const server = createMcpServer();
   const transport = new StdioServerTransport();
   await server.connect(transport);
 }
