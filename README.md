@@ -6,6 +6,8 @@
 
 A keyboard-driven todo manager for the terminal, with a TUI, a CLI, and an MCP server so your AI coding assistant can read and update the same list.
 
+![tada TUI demo](docs/demo/demo.gif)
+
 ## Install
 
 Requires Node.js 20 or later.
@@ -120,7 +122,7 @@ npm test            # vitest
 npm run build
 ```
 
-Code lives in `src/core` (pure logic on an in-memory store), with `src/cli`, `src/tui` and `src/mcp` as thin layers over it.
+Code lives in `src/core` (pure logic on an in-memory store), with `src/cli`, `src/tui` and `src/mcp` as thin layers over it. To re-record the demo GIF, see the comment at the top of `docs/demo/demo.tape`.
 
 ## License
 
